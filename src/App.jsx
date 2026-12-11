@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 
-const API = "http://localhost:4000/api";
+const API = "https://rag-documentchatappp.vercel.app/api";
 
 export default function App() {
   const [user, setUser] = useState(
